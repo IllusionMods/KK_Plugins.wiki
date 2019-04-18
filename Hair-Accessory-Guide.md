@@ -40,7 +40,7 @@ For this to function as an accessory it must have a ChaAccessoryComponent. You c
 
 ![Step 10](https://github.com/DeathWeasel1337/KK_Plugins/blob/master/Guides/Hair%20Accessory%20Guide/10.gif)
 
-Open the ChaCustomHairComponent and ChaAccessoryComponent MonoBehaviors. Copy the PathIDs from the ChaCustomHairComponent to ChaAccessoryComponent and input them in to the rendNormal array. Every mesh in this animator must be added to the rendNormal array or it cannot function correctly.
+Open the ChaCustomHairComponent and ChaAccessoryComponent MonoBehaviors. Copy the PathIDs from the ChaCustomHairComponent to ChaAccessoryComponent and input them in to the rendNormal array. Every mesh in this animator must be added to the rendNormal array or it cannot function correctly. When properly initialized it will turn green.
 
 ![Step 11](https://github.com/DeathWeasel1337/KK_Plugins/blob/master/Guides/Hair%20Accessory%20Guide/11.png)
 
