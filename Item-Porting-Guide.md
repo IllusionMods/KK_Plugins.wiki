@@ -1,5 +1,7 @@
 What you'll need:
+
 [SB3Utility](https://github.com/enimaroah/SB3Utility/releases)
+
 A game from which to port stuff
 
 First, start by opening some game files with SB3UGS. In this example I'll show you how to port stuff from Musumakeup, but the actual items are poorly organized and may be different depending on the game. It's up to you to find the stuff you want to port.
