@@ -1,4 +1,4 @@
-A guide for creating hair accessories from existing hair. For this guide you will need to use [SB3Utility](http://www.hongfire.com/forum/forum/hentai-lair/hf-modding-translation/86573-sb3utility-releases-and-discussion/page41#post4142045).
+A guide for creating hair accessories from existing hair. For this guide you will need to use [SB3Utility](https://github.com/enimaroah/SB3Utility/releases).
 
 Some hairs are comprised of multiple meshes and can be separated in to individual accessories.
 
