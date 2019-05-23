@@ -26,7 +26,7 @@ Now open the .fbx you exported earlier. Drag and drop the frame on to the root t
 
 ![Step 4](https://github.com/DeathWeasel1337/KK_Plugins/blob/master/Guides/Item%20Porting%20Guide/4.png)
 
-Drag the Imported Mesh anywhere in to the blue area of the Object Tree. Because we added the transform, SB3UGS knows where to put it.
+Drag the Imported Mesh anywhere in to the blue area of the Object Tree. Because we added the transform, SB3UGS knows where to put it. This object has no bones so it needs to be converted to a MeshRenderer.
 
 ![Step 5](https://github.com/DeathWeasel1337/KK_Plugins/blob/master/Guides/Item%20Porting%20Guide/5.png)
 
